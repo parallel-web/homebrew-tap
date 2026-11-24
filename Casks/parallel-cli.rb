@@ -1,23 +1,23 @@
 cask "parallel-cli" do
-  version "0.9.4"
+  version "0.10.4"
 
   on_macos do
     on_arm do
-      sha256 "a0835de753508b83d4700d6e53a0267fd688f681d2d281f7eea613b89b0f5d5c"
+      sha256 "45bc9b70ae024a1b149f02ed05fb72b390be84b74f0aa2096413817da1d1de8e"
       url "https://github.com/parallel-web/parallel-web-tools/releases/download/v#{version}/parallel-cli-darwin-arm64.zip"
     end
     on_intel do
-      sha256 "90a90e050c4b96206e418272bad3e9480005dee855c1f3f966435d6b2267e183"
+      sha256 "c3d3a260c69a1edc4545f2cea765138452504b0b25dcaf2ff8b7be108834cb36"
       url "https://github.com/parallel-web/parallel-web-tools/releases/download/v#{version}/parallel-cli-darwin-x64.zip"
     end
   end
   on_linux do
     on_arm do
-      sha256 "e176b05459132fd985c79211e40ae0a32a50ce8a82f78d44c6c99940c90d9467"
+      sha256 "51ac7aba3df2662f9b2402977a0dda8ca35f771f7de79844d83116c7eb4e49c9"
       url "https://github.com/parallel-web/parallel-web-tools/releases/download/v#{version}/parallel-cli-linux-arm64.zip"
     end
     on_intel do
-      sha256 "51b21f94b74f5cfc61d416d035f589191238d8a100a28ca997380ec2061c1083"
+      sha256 "2e15e7f4f554d0c87fd9ac39f611ca4d983d3a1ceb4f2d57575dc105b1b32b54"
       url "https://github.com/parallel-web/parallel-web-tools/releases/download/v#{version}/parallel-cli-linux-x64.zip"
     end
   end
