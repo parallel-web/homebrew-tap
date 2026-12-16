@@ -28,11 +28,10 @@ cask "parallel-cli" do
 
   binary "parallel-cli/parallel-cli"
 
-  preflight do
-    # Strip quarantine — binary is not notarized (same approach as kreuzberg, etc.)
-    if OS.mac?
-      system_command "/usr/bin/xattr",
-                     args: ["-dr", "com.apple.quarantine", "#{staged_path}/parallel-cli"]
+  # Strip quarantine — binary is not notarized (same approach as kreuzberg, etc.)
+  preflight_steps do
+    on_macos do
+      run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{staged_path}}/parallel-cli"]
     end
   end
 
